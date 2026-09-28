@@ -22,7 +22,7 @@ I currently use the following platforms, operating systems, tools, and programmi
   <a href="https://www.myHome.zone" target="_blank"><img src="icons/wordpress.png" alt="My WordPress Blog" height="48" width="48" /></a>
   <a href="https://github.com/dontobi" target="_blank"><img src="icons/github-light.png" alt="My Profile on GitHub" height="48" width="48" /></a>
   <a rel="me" href="https://mastodon.social/@dontobi" target="_blank"><img src="icons/mastodon-light.png" alt="My Profile on Mastodon" height="48" width="48" /></a>
-  <a rel="me" href="https://pixelfed.de/dontobi" target="_blank"><img src="icons/pixelfed-light.png" alt="My Profile on Pixelfed" height="48" width="48" /></a>
+  <a rel="me" href="https://pixelfed.social/dontobi" target="_blank"><img src="icons/pixelfed-light.png" alt="My Profile on Pixelfed" height="48" width="48" /></a>
   <a href="https://music.youtube.com/@dontobi441" target="_blank"><img src="icons/youtube-music-light.png" alt="My Profile on YouTube Music" height="48" width="48" /></a>
   <a href="https://www.google.com/maps/contrib/117682940928432908382/reviews" target="_blank"><img src="icons/maps-light.png" alt="My Profile on Google Maps" height="48" width="48" /></a>
   <a href="https://www.linkedin.com/in/tobias-schug/" target="_blank"><img src="icons/linkedin.png" alt="My Profile on LinkedIn" height="48" width="48" /></a>
