@@ -46,7 +46,7 @@ I currently use the following platforms, operating systems, tools, and programmi
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-stats-one-bice.vercel.app/api?username=dontobi&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+<img src="https://github-stats-extended.vercel.app/api?username=dontobi&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
 
 ---
 
